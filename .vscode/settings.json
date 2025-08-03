@@ -1,0 +1,19 @@
+{
+  "[svelte]": {
+    "editor.defaultFormatter": "svelte.svelte-vscode",
+    "editor.formatOnSave": true
+  },
+  "cSpell.words": [
+    "highlightjs",
+    "ungroup"
+  ],
+  "cSpell.ignoreWords": [
+    "artboard",
+    "evented",
+    "firstname",
+    "lastname",
+    "linkify",
+    "noti",
+    "ondone"
+  ],
+}
